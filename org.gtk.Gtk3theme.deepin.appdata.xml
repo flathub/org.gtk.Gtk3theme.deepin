@@ -8,4 +8,9 @@
     <p>Deepin Gtk+ theme</p>
   </description>
   <url type="homepage">https://github.com/linuxdeepin/deepin-gtk-theme</url>
+  <releases>
+    <release version="26.12.30" date="2026-12-30">
+      <description></description>
+    </release>
+  </releases>
 </component>
