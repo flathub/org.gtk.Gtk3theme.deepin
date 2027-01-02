@@ -18,8 +18,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://github.com/linuxdeepin/deepin-gtk-theme/archive/25.3.7.tar.gz",
-          "sha256": "77d6862615b726aff533d3f43e6f43e899795c7d7ec0adf0027ee8fc03922c81",
+          "url": "https://github.com/linuxdeepin/deepin-gtk-theme/archive/26.12.30.tar.gz",
+          "sha256": "d7b1cb737e4ce536e9be14c79864880b85df17d894696fb3063c2b3676eabef9",
           "x-checker-data": {
             "type": "json",
             "url": "https://api.github.com/repos/linuxdeepin/deepin-gtk-theme/releases/latest",
